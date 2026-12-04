@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Reimport the files from a directory when they are being updated.
 
 #### Params
-
 - **String** `directoryPath`: The directory to watch.
 - **Object** `[options]`: Configuration options.
 - **Function** `[options.onError]`: A callback function to handle errors.
